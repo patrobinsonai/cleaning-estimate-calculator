@@ -25,6 +25,5 @@ export const config = {
   rangePercent: 10,
   roundingCents: 500,
   defaults: { area: 1800, floors: 2, bedrooms: 3, bathrooms: 2, service: 'standard' },
-  enquiryUrl: '',
-  fiverrUrl: ''
+  enquiryUrl: ''
 };
