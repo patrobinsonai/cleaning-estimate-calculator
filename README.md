@@ -2,7 +2,7 @@
 
 A small, configurable JavaScript estimate engine used in the Clearspace cleaning-business website concept.
 
-[Try the complete live website](https://clearspace-cleaning-demo.pages.dev/) · [View my Upwork profile](https://www.upwork.com/freelancers/~016f60ebc0752c6858)
+[Try the complete live website](https://clearspace-cleaning-demo.pages.dev/) · [Pat's Design](https://pats.design)
 
 ![Clearspace interactive home estimate](images/clearspace-calculator.png)
 
